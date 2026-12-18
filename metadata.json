@@ -1,0 +1,6 @@
+{
+  "name": "PREMIUM DEALS",
+  "description": "Exclusive digital deals, subscription offers, and legitimate digital skill roadmaps crafted with precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
